@@ -1,4 +1,4 @@
-FROM alpine:3.24.3
+FROM alpine:3.25.0
 ENV FTP_USER=foo \
 	FTP_PASS=bar \
 	GID=1000 \
